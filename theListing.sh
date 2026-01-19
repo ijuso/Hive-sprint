@@ -1,5 +1,6 @@
 ls
 ls -A
-ls --format=commas
+ls -m
+ls -1
 ls -ltu
-ls -F
+ls -p
