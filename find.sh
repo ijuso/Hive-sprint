@@ -1,0 +1,4 @@
+ls -R
+find . -name "a*"
+find . -name "*z"
+find . -name "a*z"
