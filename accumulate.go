@@ -1,3 +1,5 @@
+package sprint
+
 func Accumulate(n int) int {
 
 	result := 0
