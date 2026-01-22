@@ -11,4 +11,4 @@ func Accumulate(n int) int {
 		}
 	}
 	return result
-
+}
