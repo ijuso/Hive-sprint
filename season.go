@@ -1,3 +1,5 @@
+package sprint
+
 func Season(month string) string {
 
 	switch month {
