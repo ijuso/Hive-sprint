@@ -12,6 +12,6 @@ func Season(month string) string {
 	case "sep", "oct", "nov":
 		return "autumn"
 	default:
-		return "invalid input" + month
+		return "invalid input " + month
 	}
 }
