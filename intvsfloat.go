@@ -3,10 +3,10 @@ package sprint
 func IntVsFloat(i int, f float32) string{
     
     if float32(i) > f {
-        return "integer"
+        return "Integer"
     } else if float32(i) < f {
-        return "float"
+        return "Float"
     } else {
-        return "same"
+        return "Same"
     }
 }
