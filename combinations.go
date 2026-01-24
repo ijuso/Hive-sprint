@@ -1,5 +1,5 @@
 package sprint
-// import "fmt"
+import "fmt"
 
 func Combinations() string {
 		var result string
