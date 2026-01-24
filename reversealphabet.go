@@ -1,4 +1,4 @@
-package sprint
+package main
 
 // import "fmt"
 
@@ -9,7 +9,7 @@ func ReverseAlphabet(step int) string {
 	if step <= 0 {
 		step = 1
 	}
-	for i := 122; i >= 97; i -= step {
+	for i := 'z'; i >= 'a'; i -= rune(step) {
 		result += string(i)
 	}
 
@@ -18,5 +18,5 @@ func ReverseAlphabet(step int) string {
 }
 
 // func main() {
-// 	fmt.Println(ReverseAlphabet(5))
+// 	fmt.Println(ReverseAlphabet(-2))
 // }
