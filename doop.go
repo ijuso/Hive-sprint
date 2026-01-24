@@ -13,11 +13,17 @@ func Doop(a int, op string, b int) int {
 	case "-":
 		result = a - b
 	case "/":
-		result = a / b
+		if b != 0 {
+			result = a / b
+		}
 	case "*":
 		result = a * b
 	case "%":
-		result = a % b
+		if {
+			result = a % b
+		}
+	default:
+		result = 0
 
 
 	}
