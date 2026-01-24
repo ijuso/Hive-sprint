@@ -1,12 +1,10 @@
 package sprint
 
-import "fmt"
-
 func Countdown(n int) string {
 	var result string
 
 	for i := n; i > 0; i-- {
-		result += fmt.Sprintf("%d ", i)
+		result += string('0' + i)
 	}
 
 	result += "0!"
@@ -14,5 +12,5 @@ func Countdown(n int) string {
 }
 
 // func main() {
-// 	fmt.Println(Countdown(7))
+// 	println(Countdown(7))
 // }
