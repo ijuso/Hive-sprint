@@ -19,7 +19,7 @@ func Doop(a int, op string, b int) int {
 	case "*":
 		result = a * b
 	case "%":
-		if {
+		if b != 0 {
 			result = a % b
 		}
 	default:
