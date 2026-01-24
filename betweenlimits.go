@@ -1,3 +1,5 @@
+package sprint
+
 func BetweenLimits(from, to rune) string {
 
 	//if statement to make it so input values dont matter in what order they are inputted
