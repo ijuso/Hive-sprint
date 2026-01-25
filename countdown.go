@@ -1,10 +1,10 @@
-package sprint
+package main
 
 func Countdown(n int) string {
 	var result string
 
-	for i := n; i > 0; i-- {
-		result += string('0' + i)
+	for i := n; i > 0; i -= 2 {
+		result += string('0'=rune(i))
 	}
 
 	result += "0!"
@@ -12,5 +12,5 @@ func Countdown(n int) string {
 }
 
 // func main() {
-// 	println(Countdown(7))
-// }
+//  	println(Countdown(7))
+//  }
