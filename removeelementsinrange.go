@@ -6,6 +6,13 @@ func RemoveElementsInRange(arr []float64, from, to int) []float64 {
 	if from > to {
 		from, to = to, from
 	}
+	//ensuring the bounds
+	if from < 0 {
+		from = 0
+	}
+	if to > len(arr) {
+		to = len(arr)
+	}
 
 	var start = arr[0:from]
 	var end = arr[to:]
