@@ -1,6 +1,6 @@
-package main
+package sprint
 //testing
-import "fmt"
+//import "fmt"
 
 func FilterBySum(arr [][]int, limit int) [][]int {
 
@@ -17,13 +17,9 @@ func FilterBySum(arr [][]int, limit int) [][]int {
 	}
 	return result
 
-
-
-
-
 }
 
 //testing
-func main() {
-	fmt.Println(FilterBySum([][]int{{1, 2, 3}, {2, 3, 4}, {3, 4, 5}}, 9))
-}
+// func main() {
+// 	fmt.Println(FilterBySum([][]int{{1, 2, 3}, {2, 3, 4}, {3, 4, 5}}, 9))
+// }
