@@ -1,5 +1,5 @@
-package main
-import "fmt"
+package sprint
+// import "fmt"
 
 func StrReverse(s string) string {
 
@@ -14,6 +14,6 @@ func StrReverse(s string) string {
 
 }
 
-func main() {
-	fmt.Println(StrReverse("Hello Coder!"))
-}
+// func main() {
+// 	fmt.Println(StrReverse("Hello Coder!"))
+// }
