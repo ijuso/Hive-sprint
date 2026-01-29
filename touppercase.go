@@ -1,5 +1,5 @@
 package main
-import "fmt"
+// import "fmt"
 
 func ToUpperCase(s string) string {
 
@@ -14,6 +14,6 @@ func ToUpperCase(s string) string {
 	return string(runeS)
 }
 
-func main() {
-	fmt.Println(ToUpperCase("Hello! How's your day going?"))
-}
+// func main() {
+// 	fmt.Println(ToUpperCase("Hello! How's your day going?"))
+// }
