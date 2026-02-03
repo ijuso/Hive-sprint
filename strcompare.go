@@ -1,5 +1,5 @@
-package main
-import "fmt"
+package sprint
+// import "fmt"
 
 func StrCompare(a, b string) int {
 
@@ -14,6 +14,6 @@ func StrCompare(a, b string) int {
 
 }
 
-func main() {
-	fmt.Println(StrCompare("weekday", "week"))
-}
+// func main() {
+// 	fmt.Println(StrCompare("weekday", "week"))
+// }

@@ -1,5 +1,5 @@
-package main
-import "fmt"
+package sprint
+// import "fmt"
 
 
 func StrConcatWith(strs []string, sep string) string {
@@ -15,7 +15,7 @@ func StrConcatWith(strs []string, sep string) string {
 
 }
 
-func main() {
-	toConcat := []string{"Three", " Two", " One", " Go!"}
-	fmt.Println(StrConcatWith(toConcat, "."))
-}
+// func main() {
+// 	toConcat := []string{"Three", " Two", " One", " Go!"}
+// 	fmt.Println(StrConcatWith(toConcat, "."))
+// }
