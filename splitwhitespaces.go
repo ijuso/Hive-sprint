@@ -13,7 +13,7 @@ func SplitWhitespaces(s string) []string {
 			newword = ""
 		}
 		newword += string(r)
-		fmt.Println(newword)
+		// fmt.Println(newword)
 	}
 	slice = append(slice, newword)
 	// fmt.Println("slice", slice)
