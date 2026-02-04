@@ -20,7 +20,7 @@ func StrSplitBy(s, sep string) []string {
 
 
 
-	for i:=0;i < len(s)-len(sep);i++{
+	for i:=0;i < len(s);i++{
 
 		if len(s) - i - len(sep) >= 0 && s[i:i+len(sep)] == sep {
 			slice = append(slice, word)
