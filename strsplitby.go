@@ -4,7 +4,8 @@ package sprint
 func StrSplitBy(s, sep string) []string {
 
 	if s == "" || sep == "" {
-		return []string{s}
+		return []string{}
+
 	}
 
 	slice := []string{}
