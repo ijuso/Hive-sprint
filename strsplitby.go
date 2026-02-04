@@ -1,5 +1,5 @@
-package main
-import "fmt"
+package sprint
+// import "fmt"
 
 func StrSplitBy(s, sep string) []string {
 
@@ -33,16 +33,18 @@ func StrSplitBy(s, sep string) []string {
 
 		}
 	}
+	// fmt.Println(word, slice)
 
-	num := len(s)-len(sep)
-	slice = append(slice, s[num-len(sep)+1:])
+	if len(word) > 0 {
+	slice = append(slice, word)
+	}
 
 
 	return slice
 
 }
 
-func main() {
-	s := "HowYOUhaveYOUyouYOUbeen?"
-	fmt.Println(StrSplitBy(s, "YOU"))
-}
+// func main() {
+// 	s := "HowYOUhaveYOUyouYOUbeen?"
+// 	fmt.Println(StrSplitBy(s, "YOU"))
+// }
