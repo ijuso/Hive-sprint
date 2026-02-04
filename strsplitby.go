@@ -3,7 +3,7 @@ package sprint
 
 func StrSplitBy(s, sep string) []string {
 
-	if s == "" {
+	if s == "" || sep == "" {
 		return []string{s}
 	}
 
