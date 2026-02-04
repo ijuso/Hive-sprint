@@ -3,11 +3,10 @@ package sprint
 
 func SubstrIndex(s string, toFind string) int {
 
-	if len(toFind) == 0 || len(s) == 0 {
+	if len(toFind) == 0 {
 		return 0
 	}
-
-	if len(toFind) == 0 {
+	if len(s) == 0 ||len(toFind) > len(s) {
 		return -1
 	}
 	for i :=0; i <= len(s) - len(toFind);i++ {
@@ -22,4 +21,6 @@ func SubstrIndex(s string, toFind string) int {
 // 	fmt.Println(SubstrIndex("How are you?", "o"))
 // 	fmt.Println(SubstrIndex("How are you doing?", "ou"))
 // 	fmt.Println(SubstrIndex("You can do it!", " od"))
+// 	fmt.Println(SubstrIndex("", " od"))
+// 	fmt.Println(SubstrIndex("You can do it!", ""))
 // }
