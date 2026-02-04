@@ -9,14 +9,18 @@ func SplitWhitespaces(s string) []string {
 	for _, r := range s {
 
 		if r == ' ' || r == '\n' ||r == '\t' {
-			slice = append(slice, newword)
-			newword = ""
+			if newword != "" {
+				slice = append(slice, newword)
+				newword = ""
+			}
+			continue
 		}
 		newword += string(r)
 		// fmt.Println(newword)
 	}
-	slice = append(slice, newword)
-	// fmt.Println("slice", slice)
+	if newword != "" {
+		slice = append(slice, newword)
+	}
 	return slice
 }
 
