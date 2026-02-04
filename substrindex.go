@@ -3,6 +3,8 @@ package sprint
 
 func SubstrIndex(s string, toFind string) int {
 
+
+
 	if len(toFind) == 0 {
 		return -1
 	}
@@ -11,7 +13,7 @@ func SubstrIndex(s string, toFind string) int {
 			return i
 			}
 	}
-	return -1
+	return 0
 }
 
 // func main() {
